@@ -24,4 +24,3 @@ Aplicação web para controle pessoal de despesas, desenvolvida com Vite, TypeSc
 - `src/`: interface, validações e chamadas à API.
 - `server/`: API Express, autenticação e persistência JSON.
 
-Não inclua `node_modules`, `dist` ou dados locais de usuários na entrega.
